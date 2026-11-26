@@ -59,10 +59,10 @@ Bu uygulamanın amacı; `TcpListener` ve `TcpClient` sınıfları üzerinden yer
 
 ## 📸 Ekran Görüntüleri
 ### 1. Sohbet Odası (İstemci Mesajlaşma Ekranı)
-![Sohbet Odası](YMH219-ChatApp/screenshot1.png)
+![Sohbet Odası](YMH219-ChatApp/YMH219-ChatApp/screenshot1.png)
 
 ### 2. Sunucu Yönetimi (Bağlı İstemciler ve Olay Günlüğü)
-![Sunucu Yönetimi](YMH219-ChatApp/screenshot2.png)
+![Sunucu Yönetimi](YMH219-ChatApp/YMH219-ChatApp/screenshot2.png)
 
 
 ---
